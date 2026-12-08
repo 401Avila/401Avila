@@ -1,6 +1,6 @@
 ## Hi 👋! Meu nome é Emerson Ávila.
 
-Estudante do segundo período de segurança da informação, com foco em Segurança Ofensiva (Red Team) e com Certificação Ethical Hacker da Cisco em andamento. Atualmente, estou em busca da minha primeira oportunidade na área de segurança da informação, com interesse em atuar como Pentester Júnior / Iniciante.
+Estudante do segundo período de segurança da informação, com foco em Segurança Ofensiva (Red Team) e com Certificação Ethical Hacker da Cisco em andamento. Atualmente, estou em busca da minha primeira oportunidade na área de segurança da informação e atuando como suporte de TI, com interesse em atuar como Red Team Júnior / Iniciante.
 
 ---
 
